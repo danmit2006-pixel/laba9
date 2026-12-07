@@ -1,0 +1,4 @@
+test@example.com
+@missing.com
+another@site.org
+bad.email@com
